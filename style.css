@@ -1,0 +1,301 @@
+/* الإعدادات الأساسية */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.7;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* الألوان المشتركة */
+:root {
+    --primary-color: #6c5ce7;
+    --secondary-color: #a29bfe;
+    --dark-bg: #2d3436;
+}
+
+/* شريط التنقل */
+header {
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    color: var(--dark-bg);
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-right: 25px;
+}
+
+.nav-links a {
+    color: var(--dark-bg);
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: var(--dark-bg);
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* القسم الرئيسي (Hero) */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to left, rgba(45, 52, 54, 0.9), rgba(108, 92, 231, 0.8)), url('https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1600&q=80') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding-top: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: 0.3s;
+    border: 2px solid var(--primary-color);
+    margin: 5px;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #fff;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btn-outline:hover {
+    background: #fff;
+    color: var(--dark-bg);
+}
+
+/* العناوين المشتركة */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--dark-bg);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+/* شبكة التقسيم الثلاثية */
+.grid-3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 60px 0;
+}
+
+/* قسم الخدمات */
+.card {
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    transition: 0.3s;
+    border-bottom: 4px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-bottom: 4px solid var(--primary-color);
+}
+
+.card .icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* معرض الأعمال (Portfolio) */
+.portfolio {
+    background: #fff;
+    padding: 60px 0;
+}
+
+.portfolio-item {
+    flex: 1;
+    min-width: 250px;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.portfolio-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(108, 92, 231, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.portfolio-item:hover img {
+    transform: scale(1.1);
+}
+
+.portfolio-item:hover .overlay {
+    opacity: 1;
+}
+
+.portfolio-item .overlay span {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* قسم التدريب */
+.training {
+    padding: 80px 0;
+}
+
+.training-box {
+    background: var(--dark-bg);
+    color: #fff;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: right;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.training-box h3 {
+    color: var(--secondary-color);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.course-list {
+    list-style: none;
+    margin: 20px 0 30px 0;
+}
+
+.course-list li {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+/* التذييل */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+}
+
+/* الموبايل */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    .burger {
+        display: block;
+    }
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+    .grid-3 {
+        flex-direction: column;
+    }
+    .training-box {
+        padding: 30px;
+    }
+}
